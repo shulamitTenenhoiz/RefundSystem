@@ -1,0 +1,5 @@
+IF DB_ID(N'RefundSystemDb') IS NULL
+BEGIN
+    CREATE DATABASE RefundSystemDb;
+END
+GO
